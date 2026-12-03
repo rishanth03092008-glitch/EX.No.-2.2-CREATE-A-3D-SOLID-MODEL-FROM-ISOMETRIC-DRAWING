@@ -37,8 +37,8 @@ Step 4:
 
 Output:
 <img width="871" height="668" alt="Screenshot 2026-12-03 214037" src="https://github.com/user-attachments/assets/2b32013b-d496-4c57-8425-c82386a69260" />
+<img width="942" height="662" alt="Screenshot 2026-12-03 224420" src="https://github.com/user-attachments/assets/182b3436-e09b-4f03-b894-d816e0820d58" />
 
-<img width="1013" height="718" alt="Screenshot 2026-12-01 222920" src="https://github.com/user-attachments/assets/2fa0a501-a225-4ef0-9e29-a993a32f75d3" />
 
 
 ## RESULT: 
