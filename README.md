@@ -36,7 +36,8 @@ Step 4:
 <img width="953" height="610" alt="Screenshot 2026-12-01 220355" src="https://github.com/user-attachments/assets/e838a662-58f4-453d-a788-73fbf27e2e49" />
 
 Output:
-<img width="822" height="762" alt="Screenshot 2026-12-03 195143" src="https://github.com/user-attachments/assets/addbe913-e4fc-4c91-b345-526cb8bbf855" />
+<img width="871" height="668" alt="Screenshot 2026-12-03 214037" src="https://github.com/user-attachments/assets/2b32013b-d496-4c57-8425-c82386a69260" />
+
 <img width="1013" height="718" alt="Screenshot 2026-12-01 222920" src="https://github.com/user-attachments/assets/2fa0a501-a225-4ef0-9e29-a993a32f75d3" />
 
 
